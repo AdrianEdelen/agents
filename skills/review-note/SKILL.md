@@ -21,9 +21,12 @@ Prioritize issues by real impact, not alphabetical order:
 6. **Graduations from the main dump note:** Repeated, actionable, or already-referenced chunks inside the info-dump note ready to extract.
 
 ## Output Format
-Return **at most 5 highest-leverage findings** per run (don't dump a 40-item backlog that causes alert fatigue). For each finding:
+Return **at most 5 highest-leverage findings** per run (don't dump a 40-item backlog that causes alert fatigue). Still do **not** write, rename, or delete anything on disk—show the exact proposed edits so I can review diffs alongside the reasoning:
 - **Note(s) & smell:** Which file(s) and which issue above.
 - **Why it matters:** One line.
-- **Proposed action:** Exact minimal change (fix link, extract + `![[Note#Heading]]`, merge, trim, or delete).
+- **Proposed diff / file action:**
+  - For edits: a concise unified diff (` ```diff `) showing exact removed/added lines with just enough surrounding context (don't dump whole unchanged files).
+  - For renames, merges, or deletes: state the exact `mv` / `rm` target(s) and show the diff or terse resulting content of any new/destination file.
+  - For stub creation: show the exact short file contents.
 
 End by asking which item(s) to apply.
