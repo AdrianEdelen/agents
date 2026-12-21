@@ -12,5 +12,5 @@ Portable home for reusable AI rules, panel debate agents, and skills—single so
 - `rules/global.md` — cross-project behavior rules.
 - `rules/obsidian.md.tmpl` — parameterized `model_decision` pointer template (`{{VAULT_PATH}}`).
 - `agents/` — `minimalist`, `security`, `sre`, `maintainer`.
-- `skills/` — `sync-notes`, `panel-review`, `review-note`.
+- `skills/` — `sync-notes`, `panel-review`, `review-note`, `review-dump`.
 - `SETUP.md` — NixOS and non-Nix bootstrap instructions.
