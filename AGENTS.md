@@ -15,6 +15,6 @@ This repo is the single source of truth for reusable AI behavior rules, custom s
 - **Not here:** Obsidian-only note formatting conventions belong in `<vault>/AGENTS.md`. Repo-specific build/test commands belong in each project's `<repo>/AGENTS.md`.
 
 ## Working Conventions
-- **Shared blast radius:** Changes to `main` affect every project once pulled (`git -C ~/src/agents pull` locally, or fresh clone in Remote Agents). Show concise diffs before committing.
-- **Cross-project edits:** Other projects may propose surgical improvements here or branch this repo for project-specific variants.
+- **Branching:** Small tweaks made inside `Alignment` can go directly to `main` (show a concise diff first). Use a branch and PR for larger refactors or changes coming from other projects.
+- **Shared blast radius:** Changes to `main` affect every project once pulled (`git -C ~/src/agents pull` locally, `nix flake update agents` on NixOS, or fresh clone in Remote Agents).
 - **Stay terse:** Every line added here competes for context across every project.
