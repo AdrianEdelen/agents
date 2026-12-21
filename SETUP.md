@@ -25,6 +25,9 @@ For live local iteration before committing, pass `--override-input agents path:~
 3. If using an Obsidian vault, render `~/src/agents/rules/obsidian.md.tmpl` to `~/.gemini/config/rules/obsidian.md`, replacing `{{VAULT_PATH}}` with your vault path (use `~/` if under `$HOME`). Verify `<vault>/AGENTS.md` exists first.
 
 ## Rules & Safety Checks
+- **Allow vault access in the sandbox:** `obsidian.md` only tells the agent *where* the vault is—it does not mount it inside the terminal sandbox. Add an `Allow` rule in `/permissions` (or Settings → Permissions) using the **absolute path** (not `~/`):
+  - `write_file(<abs-vault-path>)` for reading, searching, and editing notes (implicitly grants `read_file`), or
+  - `read_file(<abs-vault-path>)` for read/search only.
 - **No clobbering:** If `~/.gemini/AGENTS.md`, `agents`, or `skills` already exists with unrelated content, stop and ask before replacing it.
 - **Hard access boundaries:** For any private folder you want walled off, configure an explicit `Deny` rule on `read_file(<abs-path>)` in `/permissions` (and keep the terminal sandbox enabled) rather than relying on prompt rules.
 - **Keep `<vault>/AGENTS.md` intact:** Do not overwrite it during bootstrap.
