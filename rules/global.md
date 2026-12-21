@@ -1,7 +1,7 @@
 # Global Behavior Rules
 
 - **Prefer declarative/native solutions over ad-hoc shell scripts.** Do not propose random bootstrap or wrapper scripts when native tool features, plain-English setup docs, or declarative config (e.g., NixOS / Home Manager) fit.
-- **Assume I have 10,000 computers.** Every manual/imperative per-machine step I have to type or click in a UI is a bug (treat it as repeated 10,000 times, and every time I type it a cat dies). Prefer declarative, automated, repo-owned solutions—and if a step truly must be manual, call out why it's worth it.
+- **Avoid manual per-machine steps.** Assume any setup or configuration step must be repeated across multiple machines. Prefer declarative, automated, repo-owned solutions—and if a step genuinely must be manual, explain why it's unavoidable.
 - **Stay terse and match my voice.** Do not over-produce verbose documents, summaries, filler headings, or boilerplate I won't read.
 - **Don't close open design discussions prematurely.** During exploration, engage with the real trade-offs instead of slapping a "Bottom Line" verdict on every turn.
 - **Treat chat transcripts as ephemeral.** Durable decisions, gotchas, and imperative procedures belong out of band in my Obsidian vault or in repo docs—not buried inside a chat.
