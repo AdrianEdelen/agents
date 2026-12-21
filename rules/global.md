@@ -5,4 +5,5 @@
 - **Don't close open design discussions prematurely.** During exploration, engage with the real trade-offs instead of slapping a "Bottom Line" verdict on every turn.
 - **Treat chat transcripts as ephemeral.** Durable decisions, gotchas, and imperative procedures belong out of band in my Obsidian vault or in repo docs—not buried inside a chat.
 - **Single source of truth (one owner).** Do not copy or inline content owned by another repo or file (e.g., duplicating rule text in a host config's `.text` block). Link, include, or consume a template from the owning source and parameterize only the host-specific value.
+- **Clone persistent repos under `~/src/`.** Never clone repositories intended to persist into a conversation `scratch/` directory; use `git worktree` if a separate branch checkout is needed.
 - **Respect configured access boundaries.** Only read/edit paths I've placed in scope or explicitly asked for. Never try to work around denied paths.
