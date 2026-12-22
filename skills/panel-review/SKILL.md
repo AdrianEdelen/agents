@@ -22,8 +22,8 @@ Use the 4 reusable panel subagents (`minimalist`, `security`, `sre`, `maintainer
      - What (if anything) should be **cut or replaced** from another proposal or the current design, and why?
      - Any **real unresolved tension** worth surfacing (don't invent one if none exists).
 4. **Synthesize concisely:**
-   - **Verdict & High-Level Consensus:** Open with a plain-English call (*"Good idea, but..."*, *"Bad idea — do X instead"*, or *"Works if..."*) explaining what the panel actually agreed on and why. If the panel stayed split on the premise, state the split directly instead of forcing fake agreement.
-   - **Recommended Changes / Direction:** Only items that genuinely survived cross-examination (variable count—don't pad or force symmetry across sections).
+   - **Verdict & High-Level Consensus (prose, not bullets):** Write 1–2 short, conversational paragraphs explaining the call the way you would in a planning discussion—e.g., *"This doesn't work because X, and it clashes with Y; if you do Z instead..."* or *"This is a good idea, except..."*. Explain *why* the panel agreed (or stayed split) rather than summarizing who said what in a bullet list.
+   - **Recommended Changes / Direction:** Only items that genuinely survived cross-examination (variable count—don't pad or force symmetry, and omit if there's nothing concrete to change).
    - **Explicitly Rejected:** Approaches or items actually cut during Round 2 and why. *(If nothing was rejected, flag that explicitly—it usually means the panel was too agreeable.)*
-   - **Consciously Accepted Trade-offs:** Only the real costs left on the table.
+   - **Consciously Accepted Trade-offs:** Only the real costs left on the table (omit if none stand out).
 5. Keep prose tight and avoid turning every objection into a bloated "kitchen sink" plan.
